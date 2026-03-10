@@ -1,0 +1,11 @@
+customer_id,name,gender,age,income,debt,num_credit_cards,payment_history,loan_default
+1175,Cassandra Newton,Female,45,6748.02,8757.31,3,10,1
+5776,Natasha Dunn,Female,20,5377.47,2000.8,5,11,0
+7670,Megan Lewis,Female,62,8897.68,9898.56,5,6,1
+1757,Angela Brown,Female,46,5267.07,6732.19,1,5,1
+1235,Shane Mcintosh,Male,55,9169.81,5230.82,4,5,1
+4751,James Hanson,Male,23,6919.66,3333.44,5,7,1
+2145,Michael Schneider,Male,27,4836.14,6056.61,1,12,1
+8400,Courtney Richardson,Female,26,8350.74,4305.29,5,3,0
+5164,David Hardy,Male,67,8809.77,3308.39,3,3,0
+8910,Miguel Davis,Male,59,10257.41,12139.44,4,10,1
